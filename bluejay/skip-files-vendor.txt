@@ -231,7 +231,7 @@ etc/aconfig/flag.map
 etc/aconfig/flag.val
 etc/aconfig/package.map
 etc/aconfig_flags.pb
-etc/aidl/hfp/hfp_codec_capabilities.xml
+etc/aidl/hfp/hfp_default_codec_capabilities.xml
 etc/aidl/le_audio/aidl_audio_set_configurations.bfbs
 etc/aidl/le_audio/aidl_audio_set_scenarios.bfbs
 etc/aidl/le_audio/aidl_default_audio_set_configurations.json
@@ -469,8 +469,8 @@ lib/libmediautils_vendor.so
 lib/libmemunreachable.so
 lib/libminijail.so
 lib/libnbaio_mono.so
-lib/libprotobuf-cpp-full-6.33.5.so
-lib/libprotobuf-cpp-lite-6.33.5.so
+lib/libprotobuf-cpp-full-6.33.5-absl20260526.so
+lib/libprotobuf-cpp-lite-6.33.5-absl20260526.so
 lib/libreference-ril.so
 lib/libril.so
 lib/librilutils.so
@@ -528,7 +528,7 @@ lib64/android.hardware.boot@1.1.so
 lib64/android.hardware.common-V2-ndk.so
 lib64/android.hardware.common.fmq-V1-ndk.so
 lib64/android.hardware.drm-V1-ndk.so
-lib64/android.hardware.drm-V2-ndk.so
+lib64/android.hardware.drm-V3-ndk.so
 lib64/android.hardware.drm.common-V1-ndk.so
 lib64/android.hardware.gatekeeper-V1-ndk.so
 lib64/android.hardware.graphics.allocator-V2-ndk.so
@@ -561,6 +561,7 @@ lib64/android.hardware.secure_element@1.1.so
 lib64/android.hardware.secure_element@1.2.so
 lib64/android.hardware.security.keymint-V1-ndk.so
 lib64/android.hardware.security.keymint-V4-ndk.so
+lib64/android.hardware.security.keymint-V6-ndk.so
 lib64/android.hardware.security.rkp-V3-ndk.so
 lib64/android.hardware.security.secureclock-V1-ndk.so
 lib64/android.hardware.security.sharedsecret-V1-ndk.so
@@ -580,8 +581,8 @@ lib64/android.hardware.thermal@1.0.so
 lib64/android.hardware.thermal@2.0.so
 lib64/android.hardware.usb.gadget@1.0.so
 lib64/android.hardware.wifi.common-V2-ndk.so
-lib64/android.hardware.wifi.hostapd-V3-ndk.so
-lib64/android.hardware.wifi.supplicant-V5-ndk.so
+lib64/android.hardware.wifi.hostapd-V4-ndk.so
+lib64/android.hardware.wifi.supplicant-V6-ndk.so
 lib64/android.hidl.allocator@1.0.so
 lib64/android.hidl.memory.token@1.0.so
 lib64/android.hidl.memory@1.0.so
@@ -650,8 +651,8 @@ lib64/libonce_cell.dylib.so
 lib64/libpng.so
 lib64/libpower.so
 lib64/libprocessgroup.so
-lib64/libprotobuf-cpp-full-6.33.5.so
-lib64/libprotobuf-cpp-lite-6.33.5.so
+lib64/libprotobuf-cpp-full-6.33.5-absl20260526.so
+lib64/libprotobuf-cpp-lite-6.33.5-absl20260526.so
 lib64/libreference-ril.so
 lib64/libregex.dylib.so
 lib64/libregex_syntax.dylib.so
@@ -666,6 +667,7 @@ lib64/libtinyalsav2.so
 lib64/libtinyxml2.so
 lib64/libtrusty.so
 lib64/libui.so
+lib64/libusbhost.so
 lib64/libutils.so
 lib64/libvibratorutils.so
 lib64/libwpa_client.so
@@ -872,7 +874,7 @@ lib/android.hardware.thermal-V1-ndk.so
 lib/android.hardware.thermal@1.0.so
 lib/android.hardware.thermal@2.0.so
 lib/com.google.hardware.pixel.display-V15-ndk.so
-lib/com.google.hardware.pixel.display-V23-ndk.so
+lib/com.google.hardware.pixel.display-V24-ndk.so
 lib/pixel-power-ext-V1-ndk.so
 lib64/android.frameworks.stats-V1-cpp.so
 lib64/android.hardware.authsecret-V1-ndk.so
@@ -916,7 +918,7 @@ lib64/android.hidl.token@1.0-utils.so
 lib64/android.hidl.token@1.0.so
 lib64/com.google.hardware.pixel.display-V4-ndk.so
 lib64/com.google.hardware.pixel.display-V15-ndk.so
-lib64/com.google.hardware.pixel.display-V23-ndk.so
+lib64/com.google.hardware.pixel.display-V24-ndk.so
 lib64/pixel-power-ext-V2-ndk.so
 
 # Misc
@@ -940,8 +942,6 @@ framework/oat/arm64/com.google.android.camera.experimental2021.odex
 framework/oat/arm64/com.google.android.camera.experimental2021.vdex
 
 # Rust
-bin/dump/dump_modem
-bin/gpuflag
 lib64/libaconfig_storage_file.dylib.so
 lib64/libaconfig_storage_protos.dylib.so
 lib64/libaconfig_storage_read_api.dylib.so
