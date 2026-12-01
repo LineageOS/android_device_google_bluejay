@@ -1,5 +1,5 @@
 # All blobs below are extracted from the release mentioned in proprietary-files.txt
-vendor/apex/com.google.android.widevine-15027108-cp2a.apex
+vendor/apex/com.google.android.widevine-15719561.apex
 vendor/apex/com.google.pixel.camera.hal.apex
 vendor/apex/com.google.pixel.euicc.update.apex
 vendor/apex/com.google.pixel.wifi.ext.apex
@@ -14,6 +14,7 @@ vendor/bin/dump/dump_devfreq
 vendor/bin/dump/dump_exynos_display
 vendor/bin/dump/dump_fingerprint
 vendor/bin/dump/dump_gsc.sh
+vendor/bin/dump/dump_modem
 vendor/bin/dump/dump_modemlog
 vendor/bin/dump/dump_perf
 vendor/bin/dump/dump_pixel_metrics
@@ -24,6 +25,7 @@ vendor/bin/dump/dump_stm.sh
 vendor/bin/dump/dump_storage
 vendor/bin/dump/dump_thermal.sh
 vendor/bin/dump/dump_trusty.sh
+vendor/bin/gpuflag
 vendor/bin/hw/android.hardware.authsecret-service.citadel
 vendor/bin/hw/android.hardware.biometrics.fingerprint-service.goodix
 vendor/bin/hw/android.hardware.bluetooth-service.bcmbtlinux
@@ -319,7 +321,6 @@ vendor/etc/media_codecs_c2.xml
 vendor/etc/media_codecs_performance.xml
 vendor/etc/media_codecs_performance_c2.xml
 vendor/etc/media_profiles_V1_0.xml
-vendor/etc/memory-limiter-config.xml
 vendor/etc/mixer_paths.xml
 vendor/etc/modem/Pixel_Default.cfg
 vendor/etc/modem/Pixel_Default.nprf
@@ -1420,11 +1421,12 @@ vendor/lib/pixel_stateresidency_provider_aidl_interface-ndk.so
 vendor/lib/pixelatoms-cpp.so
 vendor/lib/sensors.usf.so
 vendor/lib/soundfx/liboffloadeffect.so
+vendor/lib/usf_sensor_hal_flags_c_lib.so
 vendor/lib/vendor.google.battery_mitigation-V1-ndk.so
 vendor/lib/vendor.google.battery_mitigation.service_static.so
 vendor/lib/vendor.google.whitechapel.audio.audioext@4.0.so
+vendor/lib/vendor.google.whitechapel.audio.extension-V10-ndk.so
 vendor/lib/vendor.google.whitechapel.audio.extension-V5-ndk.so
-vendor/lib/vendor.google.whitechapel.audio.extension-V8-ndk.so
 vendor/lib/vendor.radio.base.so
 vendor/lib/vendor.radio.protocol.sit.base.so
 vendor/lib/vendor.radio.protocol.sit.json.so
@@ -1535,6 +1537,7 @@ vendor/lib64/libgooglerilaudio.so
 vendor/lib64/libgooglerilmemmonitor.so
 vendor/lib64/libgpudataproducer.so
 vendor/lib64/libgpuflag_aconfig_rust.dylib.so
+vendor/lib64/libgpuflag_img_aconfig_rust.dylib.so
 vendor/lib64/libgril_oem-google.so
 vendor/lib64/libhwjpeg.so
 vendor/lib64/libion_google.so
@@ -1567,6 +1570,7 @@ vendor/lib64/libstreset21.so
 vendor/lib64/libsueznanoappclients.so
 vendor/lib64/libtachyon_core.so
 vendor/lib64/libtouchflow.so
+vendor/lib64/libusbhost.so
 vendor/lib64/libusf.so
 vendor/lib64/libvendor.goodix.hardware.biometrics.fingerprint@2.1.so
 vendor/lib64/libvendorgraphicbuffer.so
@@ -1582,6 +1586,7 @@ vendor/lib64/pixelstats_flags_c_lib.so
 vendor/lib64/sensors.usf.so
 vendor/lib64/soundfx/liboffloadeffect.so
 vendor/lib64/thermal-budget-interface-ndk.so
+vendor/lib64/usf_sensor_hal_flags_c_lib.so
 vendor/lib64/vendor.google.audiometricext@1.0.so
 vendor/lib64/vendor.google.battery_mitigation-V1-ndk.so
 vendor/lib64/vendor.google.battery_mitigation.service_static.so
@@ -1589,8 +1594,8 @@ vendor/lib64/vendor.google.bluetooth_ext-V1-ndk.so
 vendor/lib64/vendor.google.bluetooth_ext-V4-ndk.so
 vendor/lib64/vendor.google.google_battery-V5-ndk.so
 vendor/lib64/vendor.google.whitechapel.audio.audioext@4.0.so
+vendor/lib64/vendor.google.whitechapel.audio.extension-V10-ndk.so
 vendor/lib64/vendor.google.whitechapel.audio.extension-V5-ndk.so
-vendor/lib64/vendor.google.whitechapel.audio.extension-V8-ndk.so
 vendor/lib64/vendor.radio.base.so
 vendor/lib64/vendor.radio.protocol.sit.base.so
 vendor/lib64/vendor.radio.protocol.sit.json.so
