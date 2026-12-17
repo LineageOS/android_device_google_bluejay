@@ -1,1 +1,6 @@
+type debugfs_pixel_tracing, debugfs_type, fs_type, tracefs_type;
+
 set_prop(vendor_init, vendor_touch_dump_path_prop)
+
+allow vendor_init debugfs_pixel_tracing:dir create_dir_perms;
+allow vendor_init debugfs_pixel_tracing:file create_file_perms;

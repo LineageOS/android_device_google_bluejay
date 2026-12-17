@@ -1,0 +1,2 @@
+allow hal_power_default self:netlink_generic_socket { bind create read setopt write };
+allow hal_power_default system_suspend_server:process setsched;

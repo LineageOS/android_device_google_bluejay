@@ -1,0 +1,1 @@
+allow edgetpu_app_server pcc_data_file:file { map read };

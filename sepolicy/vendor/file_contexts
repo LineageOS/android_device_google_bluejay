@@ -1,3 +1,8 @@
+/(vendor|system/vendor)/bin/hw/com\.google\.android\.widevine\.oemcrypto-service\.default u:object_r:hal_oemcrypto_widevine_exec:s0
+/(vendor|system/vendor)/bin/hw/com\.google\.android\.widevine\.oemcrypto-service\.default-lazy u:object_r:hal_oemcrypto_widevine_exec:s0
+/dev/acd-gnss_passthrough_ctl u:object_r:aoc_device:s0
+/dev/acd-gnss_passthrough_data_rx u:object_r:aoc_device:s0
+/dev/acd-gnss_passthrough_data_tx u:object_r:aoc_device:s0
 /dev/block/platform/14700000\.ufs/by-name/fips u:object_r:fips_block_device:s0
 /vendor/bin/dump/dump_stm\.sh u:object_r:dump_stm_exec:s0
 /vendor/bin/hw/android\.hardware\.vibrator-service\.cs40l26-rust u:object_r:hal_vibrator_default_exec:s0

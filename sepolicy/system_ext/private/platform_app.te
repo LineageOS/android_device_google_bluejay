@@ -1,0 +1,1 @@
+allow platform_app clock_manager_service:service_manager find;

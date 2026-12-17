@@ -1,0 +1,3 @@
+binder_call(dcservice_app, hal_camera_default)
+
+allow dcservice_app vendor_intelligent_camera_hal_service:service_manager find;

@@ -1,0 +1,4 @@
+android.hardware.drm.IDecryptFactory/default u:object_r:hal_drm_service:s0
+com.google.android.vibrator.IPixelAudioHapticController/default u:object_r:hal_vibrator_service:s0
+com.google.android.widevine.oemcrypto.IOemCrypto/default u:object_r:hal_drm_service:s0
+com.google.android.widevine.oemcrypto.IOpkSerializer/default u:object_r:hal_drm_service:s0
