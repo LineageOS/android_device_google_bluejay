@@ -10,7 +10,8 @@
     <!-- Padding for the lock icon on the keyguard. In pixels - should not scale with display size. -->
     <dimen name="lock_icon_padding">56px</dimen>
 
-    <!-- Margin on the left side of the carrier text on Keyguard -->
+    <!-- Margin on the start side of the Keyguard status bar. This will either be applied to the
+         carrier text or the agent icon, whichever appears closer to the start side. -->
     <dimen name="keyguard_carrier_text_margin">@dimen/status_bar_padding_start</dimen>
 
     <!-- The maximum offset for the under-display fingerprint sensor (UDFPS) icon in either

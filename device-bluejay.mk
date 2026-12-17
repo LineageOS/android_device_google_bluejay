@@ -20,6 +20,7 @@ PRODUCT_PACKAGES += \
     DMServiceOverlayVendorBluejay \
     FrameworkResOverlayProductBluejay \
     FrameworkResOverlayVendorBluejay \
+    GoogleConfigOverlayBluejay \
     HbmSVManagerOverlayProductBluejay \
     PixelNfcOverlayBluejay \
     SafetyRegulatoryInfoOverlayProductBluejay \
