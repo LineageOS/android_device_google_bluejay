@@ -49,6 +49,8 @@ lib_fixups: lib_fixups_user_type = {
 blob_fixups: blob_fixups_user_type = {
     'product/etc/felica/common.cfg': blob_fixup()
         .patch_file('osaifu-keitai.patch'),
+    'vendor/bin/hw/gpsd': blob_fixup()
+        .remove_needed('android.hardware.sensors-V2-ndk.so'),
     'vendor/etc/init/init.modem_logging_control.rc': blob_fixup()
         .regex_replace(' && property:ro.debuggable=0', ''),
     (
@@ -56,6 +58,11 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/etc/init/init.storage.rc',
     ) : blob_fixup()
         .regex_replace('ro.build.type=userdebug', 'ro.debuggable=1'),
+    (
+        'vendor/lib64/hw/flp.default.so',
+        'vendor/lib64/hw/gps.default.so',
+    ) : blob_fixup()
+        .fix_soname(),
 }  # fmt: skip
 
 extract_fns: extract_fns_user_type = {
@@ -77,16 +84,6 @@ module = ExtractUtilsModule(
 
 
 def fix_vendor_file_list(file_list: FileList):
-    # flp.default & gps.default have incorrect SONAME
-    # gpsd depends on android.hardware.sensors-V2-ndk & android.hardware.sensors-V3-ndk
-    disable_checkelf_file_paths = [
-        'vendor/bin/hw/gpsd',
-        'vendor/lib64/hw/flp.default.so',
-        'vendor/lib64/hw/gps.default.so',
-    ]
-    for file_path in disable_checkelf_file_paths:
-        file_list.get_file(file_path).set_arg(FileArgs.DISABLE_CHECKELF, True)
-
     file_list.get_file('vendor/etc/vintf/manifest/manifest.xml').set_dst(
         'vendor/etc/vintf/manifest/manifest_mapper_framework.xml'
     )
